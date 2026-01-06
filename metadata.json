@@ -1,0 +1,7 @@
+{
+  "name": "Thread & Needle: E-commerce Automation",
+  "description": "A sophisticated omni-channel customer support automation platform that leverages Gemini AI to reduce human support tickets by 45%.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
